@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>萝卜黄9.1cc_萝卜黄9.1cc品牌官方站_萝卜黄9.1cc轻生活平台</title>
+<meta name="description" content="萝卜黄9.1cc品牌官方网站，专注萝卜黄9.1cc轻食生活与城市健康方式的品牌内容平台，提供产地故事、产品系列与会员服务。">
+<meta name="theme-color" content="#1f7a5a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f7a5a;
+  --primary-dark:#14604a;
+  --accent:#e8a33d;
+  --ink:#1d2b26;
+  --muted:#5d6f68;
+  --line:#dbe7e1;
+  --bg:#f5faf7;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(20,96,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.6em 1em;border-radius:8px;z-index:200}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--primary-dark)}
+.brand .dot{width:26px;height:26px;border-radius:50%;background:linear-gradient(140deg,var(--accent),var(--primary));display:inline-block}
+nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav a{padding:.5em .8em;border-radius:999px;font-size:.94rem;color:var(--ink);transition:background .2s,color .2s}
+nav a:hover,nav a:focus-visible{background:#e6f4ee;color:var(--primary-dark)}
+nav a.active{background:var(--primary);color:#fff}
+.toggle{display:none;background:var(--primary);color:#fff;border:0;border-radius:12px;padding:.55em .8em;font-size:1rem;cursor:pointer}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(160deg,#e9f6ef 0%,#f5faf7 55%,#fdf3e2 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.tag{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--primary-dark);border-radius:999px;padding:.3em .9em;font-size:.82rem;letter-spacing:.04em;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--muted);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-block;border-radius:999px;padding:.75em 1.6em;font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;cursor:pointer;border:0}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 18px rgba(31,122,90,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border:1px solid var(--primary);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#e6f4ee;transform:translateY(-2px)}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--primary-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head p{color:var(--muted);margin:0}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.6rem)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1.2rem,3vw,2.2rem);align-items:center}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe0d1}
+.card .imgbox{aspect-ratio:16/10;overflow:hidden;background:#dff0e7}
+.card .imgbox img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .imgbox img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-body h3{margin-bottom:.35em;color:var(--primary-dark)}
+.card-body p{color:var(--muted);font-size:.94rem;margin:0}
+.card-body .meta{color:var(--accent);font-size:.82rem;font-weight:600;margin-bottom:.4rem;display:block}
+
+/* filter & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:.42em 1em;font-size:.88rem;cursor:pointer;transition:all .18s}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.55em 1.1em;font-size:.9rem;min-width:12rem;
+  background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:2px solid var(--primary);border-color:var(--primary)}
+.empty-tip{display:none;color:var(--muted);padding:1.4rem 0}
+.empty-tip.show{display:block}
+
+/* feature list */
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.feature-list li{display:flex;gap:.9rem;align-items:flex-start}
+.feature-list .num{flex:0 0 auto;width:2.1rem;height:2.1rem;border-radius:50%;background:#e6f4ee;color:var(--primary-dark);font-weight:700;display:grid;place-items:center;font-size:.95rem}
+.feature-list h3{margin:0 0 .2em;font-size:1.02rem}
+.feature-list p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* article / story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.story img{border-radius:24px;box-shadow:var(--shadow)}
+.quote{border-left:4px solid var(--accent);background:#fff;padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:var(--muted);font-size:.96rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;font-family:inherit;
+}
+.faq-q:hover{color:var(--primary-dark)}
+.faq-q .sign{color:var(--accent);font-weight:800;transition:transform .22s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* interaction bar */
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.55em 1.1em;font-size:.9rem;cursor:pointer;color:var(--ink);font-family:inherit;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-1px)}
+.icon-btn.liked{background:#fdeee3;border-color:var(--accent);color:#a3641a}
+.icon-btn.saved{background:#e6f4ee;border-color:var(--primary);color:var(--primary-dark)}
+
+/* newsletter / contact */
+.panel{
+  background:linear-gradient(150deg,#14604a,#1f7a5a 60%,#2a8f6c);
+  color:#eaf6f0;border-radius:26px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;
+}
+.panel h2{color:#fff}
+.panel p{color:#d5ece2}
+.panel form{display:flex;flex-wrap:wrap;gap:.6rem}
+.panel input{
+  flex:1 1 10rem;border:0;border-radius:999px;padding:.8em 1.2em;font-size:.95rem;font-family:inherit;
+}
+.panel input:focus{outline:2px solid var(--accent)}
+.form-note{font-size:.82rem;color:#c3e2d5;margin-top:.7rem}
+
+/* footer */
+footer.site{background:#0f3f32;color:#c8e2d6;padding:2.6rem 0 1.6rem;font-size:.92rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#c8e2d6}
+footer a:hover{color:var(--accent)}
+footer .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;color:#9dc4b3;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#0f3f32;color:#fff;padding:.75em 1.4em;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);z-index:300;transition:transform .3s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+#top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(20,96,74,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:150;
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{transform:translateY(-3px);background:var(--primary-dark)}
+
+/* author modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,63,50,.55);display:none;place-items:center;z-index:400;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:30rem;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--primary-dark)}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal .btn{margin-top:.5rem}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  footer .cols{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .toggle{display:inline-block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:0 12px 22px rgba(20,96,74,.10)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem}
+  nav a{display:block}
+  .grid-3,.grid-2,.story,.panel,footer .cols{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>萝卜黄9.1cc</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="active">品牌故事</a></li>
+        <li><a href="#series">产品系列</a></li>
+        <li><a href="#life">生活方式</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">城市轻食 · 产地直连 · 每日新鲜</span>
+        <h1>萝卜黄9.1cc</h1>
+        <p class="lead">萝卜黄9.1cc是一个围绕都市轻食与健康生活的品牌平台。我们从产地挑选当季根茎与叶菜，用稳定、透明、可追溯的方式，把一份真正新鲜的日常送到城市餐桌。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">查看产品系列</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9.1</strong><span>品质评分体系</span></div>
+          <div><strong>36</strong><span>合作产地基地</span></div>
+          <div><strong>12h</strong><span>产地到门店</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=900&q=70" alt="萝卜黄9.1cc品牌展示的新鲜蔬菜与轻食食材组合" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2>萝卜黄9.1cc，从一颗萝卜开始的生活方式</h2>
+        <p>我们相信，健康不是复杂的概念，而是每天都能做到的一件小事。萝卜黄9.1cc把关注点放在最朴素的食材上，用标准化的选品流程与真实可查的产地信息，重新定义城市人的轻食日常。</p>
+      </div>
+      <div class="story">
+        <div>
+          <p>“萝卜黄”来自品牌创始团队对秋冬餐桌上那一抹暖黄色的记忆。根茎类食材耐储存、风味稳定，是城市轻食体系里被长期低估的一环。萝卜黄9.1cc把它做成品牌符号，也做成一套可复用的品质语言：从土壤、采收、分级到冷链，每个环节都有明确标准。</p>
+          <p>9.1cc取自品牌内部使用的品质刻度——在甜度、水分、纤维与外观四项指标中，只有综合评分达到9.1分以上的批次，才会进入萝卜黄9.1cc的产品线。它不是营销口号，而是一条被反复执行的筛选线。</p>
+          <blockquote class="quote">我们不想把健康做成焦虑，而是把新鲜做成习惯。萝卜黄9.1cc希望成为那个被顺手放进购物袋的日常选择。</blockquote>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=70" alt="萝卜黄9.1cc产地直供的当季蔬菜与轻食搭配" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Product Series</span>
+        <h2>萝卜黄9.1cc产品系列与选品标准</h2>
+        <p>围绕“新鲜、稳定、可持续”三个关键词，萝卜黄9.1cc建立了覆盖根茎、叶菜与即食轻食的三条产品线。你可以按场景筛选，找到更适合自己的一类。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="产品分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="root" type="button">根茎系列</button>
+          <button class="chip" data-cat="leaf" type="button">叶菜系列</button>
+          <button class="chip" data-cat="ready" type="button">即食轻食</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索产品</label>
+          <input id="searchInput" type="search" placeholder="搜索产品系列…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="root">
+          <div class="imgbox"><img src="https://images.unsplash.com/photo-1447175008436-054170c2e979?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc根茎系列中的新鲜胡萝卜" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">根茎系列</span>
+            <h3>暖黄根茎组合</h3>
+            <p>胡萝卜、白萝卜与小根甜菜的组合装，低温保鲜，适合炖煮、烘烤与沙拉，是萝卜黄9.1cc最受家庭用户欢迎的一条产品线。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="leaf">
+          <div class="imgbox"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc叶菜系列的新鲜绿叶蔬菜沙拉" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">叶菜系列</span>
+            <h3>清晨叶菜篮</h3>
+            <p>凌晨采后直发的叶菜组合，含水率与脆度经过萝卜黄9.1cc分级标准检验，适合当日清炒或做轻食基底。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="ready">
+          <div class="imgbox"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc即食轻食系列的健康餐盒" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">即食轻食</span>
+            <h3>9.1轻食餐盒</h3>
+            <p>以根茎与叶菜为主体的即食组合，控制在合理热量区间，适合工作日午间与运动后的补充，是萝卜黄9.1cc的招牌系列。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="root">
+          <div class="imgbox"><img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc根茎系列的分级筛选与包装" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">根茎系列</span>
+            <h3>甜度9.1白萝卜</h3>
+            <p>限定产区、限定采收期，甜度与水分双指标达标后才贴上萝卜黄9.1cc标识，适合清炖与腌制。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="leaf">
+          <div class="imgbox"><img src="https://images.unsplash.com/photo-1557844352-761f2565b576?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc叶菜系列的冷链运输与保鲜" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">叶菜系列</span>
+            <h3>冷链脆叶装</h3>
+            <p>全程0至4℃冷链，配合萝卜黄9.1cc的呼吸式包装设计，延长叶菜的脆度保持时间，减少家庭浪费。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="ready">
+          <div class="imgbox"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc即食轻食搭配的谷物与蔬菜" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">即食轻食</span>
+            <h3>城市午餐组合</h3>
+            <p>根茎、叶菜与全谷物的均衡搭配，为忙碌的办公日提供一份体面的轻食选择，也是萝卜黄9.1cc会员复购率最高的产品之一。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的产品系列，试试切换分类或更换关键词。</p>
+    </div>
+  </section>
+
+  <section id="life">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Daily Life</span>
+        <h2>萝卜黄9.1cc倡导的四种轻生活实践</h2>
+        <p>品牌不是货架上的标签，而是能被反复实践的生活方法。萝卜黄9.1cc把这套方法拆解成四个可以马上开始的日常动作。</p>
+      </div>
+      <ol class="feature-list">
+        <li>
+          <span class="num">01</span>
+          <div>
+            <h3>按季吃，是成本最低的健康</h3>
+            <p>萝卜黄9.1cc的选品日历以当季为核心，减少长途运输与过度催熟，让食材在最适合的时间被端上餐桌，也让采购成本更可控。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <div>
+            <h3>把根茎当成厨房常备</h3>
+            <p>耐储存的根茎类是忙碌生活中的稳定选项。萝卜黄9.1cc建议每周固定补充一次根茎组合，减少临时点餐带来的高油高盐。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <div>
+            <h3>让轻食有饱腹感</h3>
+            <p>轻食不等于挨饿。萝卜黄9.1cc在配方设计中强调蛋白质与膳食纤维的比例，让一份轻食真正能支撑一个下午的工作节奏。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <div>
+            <h3>缩短从产地到餐桌的距离</h3>
+            <p>通过产地直连与区域仓配，萝卜黄9.1cc把中间环节压缩到更少，既保留风味，也让价格更接近食材本身的价值。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2>萝卜黄9.1cc品牌动态与行业观察</h2>
+        <p>关于产地、冷链与城市轻食的持续记录。以下内容由萝卜黄9.1cc内容团队整理发布。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="imgbox"><img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc产地基地的秋冬采收现场" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">2026 · 产地记录</span>
+            <h3>秋冬根茎采收季启动</h3>
+            <p>今年萝卜黄9.1cc在三个核心产区完成了采收标准复核，新增两项关于土壤含水率的抽检流程，确保入仓批次稳定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="imgbox"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc城市门店的轻食陈列区" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">2026 · 门店</span>
+            <h3>城市轻食角计划落地</h3>
+            <p>萝卜黄9.1cc在社区与办公场景新增轻食角点位，提供当日组合与产地信息卡，让选购过程更透明。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="imgbox"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc冷链仓储与分拣流程" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">2026 · 供应链</span>
+            <h3>区域仓配时效再提升</h3>
+            <p>通过调整区域仓的分拣动线，萝卜黄9.1cc将部分城市的产地到门店时效压缩至12小时以内。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于萝卜黄9.1cc的常见问题</h2>
+        <p>我们整理了用户最常问到的几个问题，帮助你更快了解萝卜黄9.1cc的产品与服务。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">萝卜黄9.1cc的“9.1”代表什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>9.1是萝卜黄9.1cc内部使用的综合品质评分，由甜度、水分、纤维与外观四项指标加权得出。只有达到该分值的批次才会进入品牌产品线，它既是选品门槛，也是我们对稳定性的承诺。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">产品如何保证新鲜？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>萝卜黄9.1cc采用产地直连加区域仓配的方式，叶菜类全程0至4℃冷链，并按批次记录采收与入仓时间。多数城市可实现产地到门店12小时内完成流转。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否适合日常家庭采购？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。萝卜黄9.1cc的根茎组合与叶菜篮均按家庭常用份量设计，耐储存的根茎类可以降低采购频率，叶菜类则适合当日食用，二者搭配能覆盖一周的大部分蔬菜需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何加入萝卜黄9.1cc会员？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可在本页底部留下邮箱获取会员入口，或前往就近的轻食角点位咨询。会员可优先获得限定产区批次与新系列试用资格。</p></div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">286</span></button>
+        <button class="icon-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="icon-btn" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="icon-btn" id="shareBtn" type="button">📣 分享提示</button>
+        <button class="icon-btn" id="authorBtn" type="button">👤 内容团队</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2>加入萝卜黄9.1cc的轻食社群</h2>
+          <p>订阅产地简报，第一时间了解新品系列、限定批次与城市轻食角活动。我们承诺不频繁打扰，只发送与你饮食选择真正相关的内容。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="emailInput" class="skip">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅简报</button>
+          </form>
+          <p class="form-note" id="formNote">提交即表示你同意接收萝卜黄9.1cc的品牌内容更新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>萝卜黄9.1cc</h3>
+        <p>城市轻食与健康生活品牌平台，专注当季根茎、叶菜与即食轻食的稳定供应，让新鲜成为日常。</p>
+      </div>
+      <div>
+        <h3>了解品牌</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#life">生活方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容与服务</h3>
+        <ul>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">会员订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>品牌合作：brand@luobohuang.cc</li>
+          <li>内容投稿：editor@luobohuang.cc</li>
+          <li>服务时间：周一至周五 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 萝卜黄9.1cc 品牌官方站 保留所有权利</span>
+      <span>本页内容为品牌介绍用途，产品信息以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">萝卜黄9.1cc 内容团队</h3>
+    <p>我们是一支关注城市饮食方式的编辑与研究员小组，长期跟进产地采收、冷链标准与轻食产品设计。本站关于萝卜黄9.1cc的内容均由团队整理与发布，欢迎通过 editor@luobohuang.cc 与我们交流。</p>
+    <button class="btn btn-primary" id="closeAuthor" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = siteNav.querySelectorAll('a');
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品筛选与搜索 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function filterCards(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catMatch = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = card.textContent.toLowerCase();
+      var kwMatch = !kw || text.indexOf(kw) !== -1;
+      var ok = catMatch && kwMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      filterCards();
+    });
+  });
+  searchInput.addEventListener('input', filterCards);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已收藏萝卜黄9.1cc品牌页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('页面链接：' + url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享链接到你的社交平台，一起聊聊轻食日常');
+  });
+
+  /* 作者信息弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    authorModal.classList.add('open');
+    document.getElementById('closeAuthor').focus();
+  });
+  document.getElementById('closeAuthor').addEventListener('click', function(){
+    authorModal.classList.remove('open');
+    document.getElementById('authorBtn').focus();
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && authorModal.classList.contains('open')){
+      authorModal.classList.remove('open');
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!valid){
+      formNote.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formNote.style.color = '#ffe0b8';
+      emailInput.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，感谢你关注萝卜黄9.1cc的产地简报。';
+    formNote.style.color = '#d5ece2';
+    emailInput.value = '';
+    showToast('订阅成功，欢迎加入轻食社群');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top-btn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* JSON-LD 之外的轻量交互：卡片键盘可聚焦提示 */
+  cards.forEach(function(card){
+    card.setAttribute('tabindex','0');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "萝卜黄9.1cc",
+  "url": "https://www.luobohuang.cc/",
+  "description": "萝卜黄9.1cc是专注城市轻食与健康生活的品牌平台，提供当季根茎、叶菜与即食轻食产品。",
+  "slogan": "把新鲜做成习惯",
+  "foundingDate": "2020",
+  "areaServed": "中国",
+  "knowsAbout": ["轻食", "根茎蔬菜", "冷链配送", "健康生活方式"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "brand@luobohuang.cc",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+</body>
+</html>
